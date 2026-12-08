@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-08",
   "description": "ASN blocklist for Cloudflare WAF custom rules (sites with primarily Spanish audience). Severity is empirical from observed traffic patterns, not a global threat score.",
   "severity_scale": {
     "high": "Agresivo o mucho spray (muchas IPs 1–2 req / pocas IPs con miles de req)",
@@ -364,6 +364,13 @@
       "country": "US",
       "severity": "medium",
       "notes": "Salida VPN/proxy; patrón multi-IP (posible falso positivo)."
+    },
+    {
+      "asn": 213954,
+      "name": "Global Transit Systems",
+      "country": "US",
+      "severity": "high",
+      "notes": "Hosting; crawling masivo de catálogo PrestaShop desde DE, 1521 req desde 1 IP (185.168.31.212) en farmaciamacias (propuesta 2026-12-08)."
     },
     {
       "asn": 215703,
