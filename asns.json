@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-21",
   "description": "ASN blocklist for Cloudflare WAF custom rules (sites with primarily Spanish audience). Severity is empirical from observed traffic patterns, not a global threat score.",
   "severity_scale": {
     "high": "Agresivo o mucho spray (muchas IPs 1–2 req / pocas IPs con miles de req)",
@@ -462,6 +462,13 @@
       "country": "US",
       "severity": "medium",
       "notes": "Hosting/proxy; volumen alto multi-IP."
+    },
+    {
+      "asn": 402944,
+      "name": "Andelis AI",
+      "country": "US",
+      "severity": "high",
+      "notes": "Red de hosting/IA; ~17.700 req desde 1 IP (205.164.33.199) en farmaciamacias, UA Chrome/Windows (propuesta 2026-12-21)."
     }
   ]
 }
