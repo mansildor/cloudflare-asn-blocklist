@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "description": "ASN blocklist for Cloudflare WAF custom rules (sites with primarily Spanish audience). Severity is empirical from observed traffic patterns, not a global threat score.",
   "severity_scale": {
     "high": "Agresivo o mucho spray (muchas IPs 1–2 req / pocas IPs con miles de req)",
@@ -490,6 +490,13 @@
       "country": "DE",
       "severity": "high",
       "notes": "Hosting/cloud; tráfico de crawling a las tiendas."
+    },
+    {
+      "asn": 218105,
+      "name": "Express Technologies Ltd",
+      "country": "VG",
+      "severity": "high",
+      "notes": "Hosting/VPN offshore; tráfico de crawling a las tiendas."
     }
   ]
 }
